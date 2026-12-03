@@ -1,29 +1,15 @@
-# Raw data: PPMI-derived, covered by the PPMI Data Use Agreement - do not redistribute
-DATSCAN.csv
-*.xlsx
+# Repository holds only the code and the results. Everything else stays local.
+/*
+!/.gitignore
+!/README.md
+!/workspace/
+/workspace/*
+!/workspace/code/
+!/workspace/results/
 
-# Top-level duplicates of files kept under workspace/
-/cv_results.csv
-/HANDOFF_DATSCAN_PAPER.md
-/results/
-/figures/
+# Never commit the raw data (PPMI Data Use Agreement)
+DATSCAN.csv
 
 # Python
 __pycache__/
 *.pyc
-
-# LaTeX build artifacts
-*.aux
-*.log
-*.out
-*.bbl
-*.blg
-*.synctex.gz
-*.toc
-
-# Manuscript and architecture diagram (PDF / Word / LaTeX) kept local only
-*.tex
-*.bib
-*.pdf
-*.doc
-*.docx
