@@ -53,8 +53,22 @@ workspace/
     ├── cv_tests_vs_ebm.csv     # Corrected t-tests, EBM (eng) vs every other configuration
     ├── holdout_results.csv     # Hold-out metrics with bootstrap CIs, DeLong and McNemar tests
     ├── ebm_importance.csv      # EBM term importances (mean |logit contribution|)
-    └── analysis_log.json       # Full statistical analysis log
+    ├── analysis_log.json       # Full statistical analysis log
+    └── figures/
+        ├── fig_cv_boxplots.png        # CV AUC and balanced accuracy per configuration
+        ├── fig_feature_ablation.png   # Raw vs engineered features, mean CV AUC per model
+        ├── fig_roc_calibration.png    # Hold-out ROC and calibration curves, EBM vs top baselines
+        ├── fig_ebm_explanations.png   # EBM global importance and top shape functions
+        └── fig_distributions.png      # Class-conditional distributions of PC_RATIO_MIN and CAU_AI
 ```
+
+## Figures
+
+| | |
+|---|---|
+| ![CV box plots](workspace/results/figures/fig_cv_boxplots.png) | ![Feature ablation](workspace/results/figures/fig_feature_ablation.png) |
+| ![ROC and calibration](workspace/results/figures/fig_roc_calibration.png) | ![EBM explanations](workspace/results/figures/fig_ebm_explanations.png) |
+| ![Distributions](workspace/results/figures/fig_distributions.png) | |
 
 Metrics reported throughout: ROC-AUC, PR-AUC, accuracy, balanced accuracy, F1, sensitivity, specificity, MCC and Brier score. Abnormal is the positive class and the threshold is 0.5.
 
