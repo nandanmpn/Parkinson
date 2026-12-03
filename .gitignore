@@ -1,0 +1,22 @@
+# Raw data: PPMI-derived, covered by the PPMI Data Use Agreement - do not redistribute
+DATSCAN.csv
+*.xlsx
+
+# Top-level duplicates of files kept under workspace/
+/cv_results.csv
+/HANDOFF_DATSCAN_PAPER.md
+/results/
+/figures/
+
+# Python
+__pycache__/
+*.pyc
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+*.toc
