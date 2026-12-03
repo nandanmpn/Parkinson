@@ -20,3 +20,10 @@ __pycache__/
 *.blg
 *.synctex.gz
 *.toc
+
+# Manuscript and architecture diagram (PDF / Word / LaTeX) kept local only
+*.tex
+*.bib
+*.pdf
+*.doc
+*.docx

@@ -14,9 +14,9 @@ against classical SBR classifiers under nested, repeated cross-validation.
 | `workspace/code/validation/` | Reproduction and verification scripts and their outputs |
 | `workspace/code/requirements_frozen.txt` | Exact Python package versions used |
 | `workspace/results/` | Per-fold CV metrics, CV summary, statistical tests, hold-out results, EBM term importances |
-| `workspace/figures/`, `workspace/final/figures/` | Result figures (CV box plots, ROC/calibration, feature ablation, EBM explanations, architecture) |
-| `workspace/final/` | Manuscript (`paper.tex`, `refs.bib`, `paper.pdf`) and validation report |
-| `workspace/inputs/` | Idea summary, experimental log, template and guidelines used to write the paper |
+| `workspace/figures/`, `workspace/final/figures/` | Result figures (PNG: CV box plots, ROC/calibration, feature ablation, EBM explanations, architecture) |
+| `workspace/final/validation_report.md` | Reproduction / validation report |
+| `workspace/inputs/` | Idea summary, experimental log and guidelines |
 
 ## Data availability
 
